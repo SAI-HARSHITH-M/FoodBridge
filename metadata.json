@@ -1,0 +1,6 @@
+{
+  "name": "FoodBridge",
+  "description": "Connecting Surplus Food and Essential Supplies with Empty Plates - A platform bridging surplus food, clothes, books, and extras from partners to local orphanages, NGOs, and shelters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
